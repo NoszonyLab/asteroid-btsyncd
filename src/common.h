@@ -44,6 +44,10 @@
 #define SCREENSHOT_MAIN_IFACE        "org.nemomobile.lipstick"
 #define SCREENSHOT_PATH_BASE         "/org/nemomobile/lipstick/screenshot"
 
+#define PHONELINK_SERVICE_NAME       "org.asteroidos.PhoneLink"
+#define PHONELINK_MAIN_IFACE         "org.asteroidos.PhoneLink1"
+#define PHONELINK_PATH               "/org/asteroidos/PhoneLink"
+
 /* GATT Services and Characteristics UUIDs */
 
 #define MEDIA_UUID        "00007071-0000-0000-0000-00A57E401D05"
@@ -73,5 +77,8 @@
 
 #define TIME_UUID         "00005071-0000-0000-0000-00A57E401D05"
 #define TIME_SET_UUID     "00005001-0000-0000-0000-00A57E401D05"
+
+#define INTERNET_UUID     "00004071-0000-0000-0000-00A57E401D05"
+#define INTERNET_PSM_UUID "00004001-0000-0000-0000-00A57E401D05"
 
 #endif // COMMON_H

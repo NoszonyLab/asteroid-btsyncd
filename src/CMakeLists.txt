@@ -9,6 +9,7 @@ set(
 	screenshotservice.cpp
 	settime.cpp
 	timeservice.cpp
+	internetservice.cpp
 	service.cpp
 	characteristic.cpp
 	descriptor.cpp
@@ -29,6 +30,7 @@ set(
 	screenshotservice.h
 	settime.h
 	timeservice.h
+	internetservice.h
 	service.h
 	characteristic.h
 	descriptor.h
